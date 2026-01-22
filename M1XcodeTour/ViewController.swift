@@ -15,5 +15,7 @@ class ViewController: UIViewController {
         
     print ("VC updated")
     }
+
+print("Updated VC")
 }
 
